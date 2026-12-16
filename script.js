@@ -49,15 +49,16 @@ const SIDE_LABELS = { microentrepreneur: "Microentrepreneur", lgu: "LGU" };
 const WHERE_OPTIONS = {
   lgu: {
     web: [
-      { group: "Overview", items: ["Dashboard", "Analytics"] },
-      { group: "Capacity Building", items: ["Assessments", "Responses", "Training Materials", "Calculator", "MERP Toolkit"] },
-      { group: "Disaster Monitoring", items: ["Control Room", "Post-Disaster", "Untargetable MSME", "Settings"] },
-      { group: "Content", items: ["News Updates"] }
+      { group: "Overview", items: ["Dashboard"] },
+      { group: "Capacity Building", items: ["Assessments", "Responses", "Training Materials", "MERP Toolkit Responses"] },
+      { group: "Disaster Monitoring", items: ["Control Room", "Post-Disaster", "Settings"] },
+      { group: "Content", items: ["Announcements"] },
+      { group: "Users", items: ["LGU MSME Registry"] },
     ],
     mobile: [
       { group: "Overview", items: ["Dashboard", "Analytics"] },
-      { group: "Capacity Building", items: ["Assessments", "Responses"] },
-      { group: "Disaster Monitoring", items: ["Hazard Map", "Control Room", "Post-Disaster"] }
+      { group: "Capacity Building", items: ["Survey Responses", "MERP Toolkit", "Needs attention"] },
+      { group: "Disaster Monitoring", items: ["Hazard Map", "Disaster Monitoring", "LDRRM Readiness", "Post-disaster", "Untergetable MSMEs"] }
     ]
   },
   microentrepreneur: {
