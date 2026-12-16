@@ -63,7 +63,7 @@ const WHERE_OPTIONS = {
   },
   microentrepreneur: {
     web: ["Profile", "Assessments", "Analytics Report", "Mapping", "Training Programs", "Financial Calculator", "News and Updates"],
-    mobile: ["Home", "Disaster Info", "RiskMetrics", "Resources"]
+    mobile: ["Home", "RiskMetrics", "Resources", "Analytics"]
   }
 };
 
